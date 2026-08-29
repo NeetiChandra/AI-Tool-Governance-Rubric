@@ -1,0 +1,2 @@
+# No third-party dependencies — scoring and rendering use only the
+# Python standard library (json, os, html).
